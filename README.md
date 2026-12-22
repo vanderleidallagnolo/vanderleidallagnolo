@@ -6,7 +6,18 @@ I have 20 years of experience across the full software development lifecycle, fr
 
 ## What I do now
 
-As Team Lead Manager at Oakmont Group (remote), I lead and work in a support team using OpenText SMAX and UCMDB, and I promote new developments and integrations.
+- **Team Lead Manager at Oakmont Group** (remote): I lead and work in a support team using OpenText SMAX and UCMDB, and I promote new developments and integrations.
+- **Tech lead and lead developer at [TGW Solutions](https://github.com/TGW-Solutions)**: I lead the technology and development of all TGW Solutions products.
+
+## TGW Solutions products
+
+- **ESMS, Enterprise Management Portal**: users, commercial parties, projects, service catalogue and pricing, operating costs, revenue tracking, and an encrypted credentials vault with email-OTP reveal auditing.
+- **LinkForge**: a self-hosted API development and testing workbench with collections, environments, variables, assertions, chained requests and run history.
+- **TGW AI**: the platform core for TGW's AI features, with sign-in, privileges, modules, an encrypted vault, encrypted backup and restore, and a guarded release process.
+- **Dashboard Manager**: a portal for boards, board items and their environments, members and relationships.
+- **DashtrsMax**: a PHP and MariaDB/MySQL application shell with session authentication, user management and per-user modules.
+- **[Tanakh-PgSQL-Database](https://github.com/TGW-Solutions/Tanakh-PgSQL-Database)**: an open PostgreSQL dataset of the Tanakh with Masoretic and consonantal Hebrew text, word-by-word tokens, gematria values, multilingual translations and a Hebrew lexicon (CC BY-SA 3.0).
+- **TGW Solutions website and CMS**.
 
 ## Tech stack
 
@@ -22,6 +33,7 @@ As Team Lead Manager at Oakmont Group (remote), I lead and work in a support tea
 ## Experience
 
 - **Team Lead Manager**, Oakmont Group · 2024–present · remote
+- **Tech lead and lead developer**, TGW Solutions
 - **Senior .NET Developer**, Evertec · 2023–2024 · remote
 - **Full-stack Developer**, Ellevo · 2022–2024 · remote · Classic ASP, Visual Basic, C#/.NET, SQL Server, Azure DevOps
 - **Full Stack Developer and IT entrepreneur**, Teclógica and other companies · 2000–2014 · founded a company that developed an ERP for the textile industry; also worked in analysis, project design and development
