@@ -1,58 +1,52 @@
-# Vanderlei Dallagnolo - Public Profile 
-- 👋 Hi, I’m @vanderleidallagnolo
+# Hi, I'm Vanderlei Dallagnolo 👋
 
-<div>
-        <a href="https://github.com/vanderleidallagnolo">
-        <img height="180em" src="https://github-readme-stats.vercel.app/api?username=vanderleidallagnolo&show_icons=true&theme=dark&include_all_commits=true&count_private=true" style="max-width: 50%;">
-        <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vanderleidallagnolo&layout=compact&langs_count=7&theme=dark" style="max-width: 50%;">
-  </a>
-</div>
+**Founder and lead developer at [TGW Solutions](https://tgw.solutions)**, where I design and build enterprise management platforms, integration tooling and AI-ready business systems for companies that need software that fits how they actually operate.
 
-<hr>
+### 🛠️ What I build
 
-<div>
-        <a href="https://github.com/vanderleidallagnolo">
-      <img align="center" alt="Vanderlei-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg" >
-        <img align="center" alt="Vanderlei-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" >
-        <img align="center" alt="Vanderlei-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" >
-         <img align="center" alt="Vanderlei-MS-SQL-SERVER" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" >
-        <img align="center" alt="Vanderlei-MYSQL" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/mysql/mysql-original.svg" >
-        <img align="center" alt="Vanderlei-PHP" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/php/php-original.svg" >
-        <img align="center" alt="Vanderlei-PHP" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/nodejs/nodejs-original.svg" >
-                
-    
-                
-                
-  </a>
-</div>
+- **Enterprise management portals**: commercial parties and relationships, projects, service catalogues and pricing, operating costs and revenue tracking, all in one place.
+- **Secure-by-design platforms**: encrypted credential vaults with OTP-verified reveal and audit trails, role and privilege models, encrypted backup and restore.
+- **Integration and API tooling**: a self-hosted workbench for building, chaining and asserting HTTP requests between enterprise systems.
+- **AI platform foundations**: the core TGW AI platform that upcoming AI features are built on.
+- **Open data**: [Tanakh-PgSQL-Database](https://github.com/TGW-Solutions/Tanakh-PgSQL-Database), an open PostgreSQL dataset of the Hebrew Bible with word-level tokens, gematria, translations and lexicon.
 
-#
-        
-![Snake animation](https://github.com/vanderleidallagnolo/vanderleidallagnolo/blob/output/github-contribution-grid-snake.svg)
-        
-#
+I work spec-first: architecture, schema and release plans are documented before code, and every production change goes through a guarded release process.
 
-a . Currently working at the leve 2 for the SLA - service level agreement - of the Ellevo company.
+### 🤝 Clients
 
-Site of Ellevo: www.ellevo.com.
+- **Oakmont Group**: enterprise service-management tooling, documentation automation and integration workbench deployments.
 
-In this position I provide support and development for the solution Plataforma Ellevo.
+### 🧰 Tech stack
 
-b. Studying by myself with focus on these topics:
-- C#
-- WEB DEV
-- SQL SERVER
+<p>
+  <img alt="PHP" title="PHP" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg">
+  <img alt="MySQL" title="MySQL / MariaDB" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg">
+  <img alt="PostgreSQL" title="PostgreSQL" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg">
+  <img alt="Docker" title="Docker" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg">
+  <img alt="Python" title="Python" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg">
+  <img alt="TypeScript" title="TypeScript" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg">
+  <img alt="JavaScript" title="JavaScript" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg">
+  <img alt="Next.js" title="Next.js" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg">
+  <img alt="React" title="React" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg">
+  <img alt="Linux" title="Linux" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg">
+  <img alt="Git" title="Git" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg">
+</p>
 
-c. I am returning to the I.T. area, so my experience and knowledge are far greater than what
-is seeing here at this moment. I will update and increment gradually.
+- **Core:** PHP 8 · MySQL / MariaDB · PostgreSQL · Docker
+- **Also:** Python · TypeScript · Next.js / React (Payload CMS) · REST API integration · SMTP / transactional email
 
-## 💞️ I’m looking to collaborate on anything
-- 📫 How to reach me 
--  - vanderlei.dallagnolo@gmail.com
--  - vanderlei.dallagnolo@protonmail.con 
--  - vanderlei.dallagnolo@voltaraprogramar.com
+### 📊 GitHub stats
 
-<!---
-vanderleidallagnolo/vanderleidallagnolo is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=vanderleidallagnolo&show_icons=true&theme=dark&include_all_commits=true&count_private=true&hide_border=true" alt="GitHub stats">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vanderleidallagnolo&layout=compact&langs_count=8&theme=dark&hide_border=true" alt="Top languages">
+</p>
+
+![Contribution snake](https://raw.githubusercontent.com/vanderleidallagnolo/vanderleidallagnolo/output/github-contribution-grid-snake.svg)
+
+### 📫 Get in touch
+
+- 🌐 [tgw.solutions](https://tgw.solutions)
+- ✉️ [vanderlei.dallagnolo@tgw.solutions](mailto:vanderlei.dallagnolo@tgw.solutions)
+
+Open to projects in enterprise systems, integrations and secure business platforms.
