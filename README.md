@@ -11,17 +11,20 @@ I have 20 years of experience across the full software development lifecycle, fr
 
 ## TGW Solutions products
 
+- **Pardes, mobile and web app**: one TypeScript codebase that ships as an Android and iOS app and as a web app. It includes a Tanakh reader, halachic times (zmanim), a Jewish calendar and culture content, plus a premium tier with gematria search, a Kabbalah course and the Tree of Life. The app is available in English, Portuguese, Spanish, Hebrew and Arabic.
+  - *Stack:* React Native, Expo (Router, EAS Build, Submit and over-the-air updates), React Native Web, Supabase (PostgreSQL, row-level security, Edge Functions, Auth), RevenueCat in-app purchases, i18next, SQLite and encrypted on-device storage, Jest, Maestro end-to-end tests.
 - **ESMS, Enterprise Management Portal**: users, commercial parties, projects, service catalogue and pricing, operating costs, revenue tracking, and an encrypted credentials vault with email-OTP reveal auditing.
 - **LinkForge**: a self-hosted API development and testing workbench with collections, environments, variables, assertions, chained requests and run history.
 - **TGW AI**: the platform core for TGW's AI features, with sign-in, privileges, modules, an encrypted vault, encrypted backup and restore, and a guarded release process.
 - **Dashboard Manager**: a portal for boards, board items and their environments, members and relationships.
 - **DashtrsMax**: a PHP and MariaDB/MySQL application shell with session authentication, user management and per-user modules.
-- **[Tanakh-PgSQL-Database](https://github.com/TGW-Solutions/Tanakh-PgSQL-Database)**: an open PostgreSQL dataset of the Tanakh with Masoretic and consonantal Hebrew text, word-by-word tokens, gematria values, multilingual translations and a Hebrew lexicon (CC BY-SA 3.0).
+- **[Tanakh-PgSQL-Database](https://github.com/TGW-Solutions/Tanakh-PgSQL-Database)**: an open PostgreSQL dataset of the Tanakh with Masoretic and consonantal Hebrew text, word-by-word tokens, gematria values, multilingual translations and a Hebrew lexicon (CC BY-SA 3.0). It is the dataset Pardes uses.
 - **TGW Solutions website and CMS**.
 
 ## Tech stack
 
 - **Main:** C#, .NET, ASP.NET MVC, SQL Server, JavaScript, HTML, CSS, Bootstrap
+- **Mobile and web apps:** TypeScript, React Native, Expo, React Native Web, Supabase, PostgreSQL
 - **ITSM:** OpenText SMAX, UCMDB, IT integration
 - **Tools:** Azure DevOps Server, IIS, Postman, Swagger, SOAP UI
 - **Also worked with:** Classic ASP, VB6, Java, JSP, Oracle, Delphi, PHP, MySQL
