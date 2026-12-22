@@ -1,58 +1,42 @@
-# Vanderlei Dallagnolo - Public Profile 
-- 👋 Hi, I’m @vanderleidallagnolo
+# Vanderlei Dallagnolo
 
-<div>
-        <a href="https://github.com/vanderleidallagnolo">
-        <img height="180em" src="https://github-readme-stats.vercel.app/api?username=vanderleidallagnolo&show_icons=true&theme=dark&include_all_commits=true&count_private=true" style="max-width: 50%;">
-        <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vanderleidallagnolo&layout=compact&langs_count=7&theme=dark" style="max-width: 50%;">
-  </a>
-</div>
+**Tech Lead | Full Stack Developer** · Blumenau, Santa Catarina, Brazil
 
-<hr>
+I have 20 years of experience across the full software development lifecycle, from analysis and project design to development and support. I have worked in the services, industry, food, commerce and security sectors. I work in English with high proficiency.
 
-<div>
-        <a href="https://github.com/vanderleidallagnolo">
-      <img align="center" alt="Vanderlei-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg" >
-        <img align="center" alt="Vanderlei-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" >
-        <img align="center" alt="Vanderlei-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" >
-         <img align="center" alt="Vanderlei-MS-SQL-SERVER" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" >
-        <img align="center" alt="Vanderlei-MYSQL" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/mysql/mysql-original.svg" >
-        <img align="center" alt="Vanderlei-PHP" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/php/php-original.svg" >
-        <img align="center" alt="Vanderlei-PHP" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/nodejs/nodejs-original.svg" >
-                
-    
-                
-                
-  </a>
-</div>
+## What I do now
 
-#
-        
-![Snake animation](https://github.com/vanderleidallagnolo/vanderleidallagnolo/blob/output/github-contribution-grid-snake.svg)
-        
-#
+As Team Lead Manager at Oakmont Group (remote), I lead and work in a support team using OpenText SMAX and UCMDB, and I promote new developments and integrations.
 
-a . Currently working at the leve 2 for the SLA - service level agreement - of the Ellevo company.
+## Tech stack
 
-Site of Ellevo: www.ellevo.com.
+- **Main:** C#, .NET, ASP.NET MVC, SQL Server, JavaScript, HTML, CSS, Bootstrap
+- **ITSM:** OpenText SMAX, UCMDB, IT integration
+- **Tools:** Azure DevOps Server, IIS, Postman, Swagger, SOAP UI
+- **Also worked with:** Classic ASP, VB6, Java, JSP, Oracle, Delphi, PHP, MySQL
 
-In this position I provide support and development for the solution Plataforma Ellevo.
+## Selected projects
 
-b. Studying by myself with focus on these topics:
-- C#
-- WEB DEV
-- SQL SERVER
+- [Zabbix_API_through_Angular](https://github.com/vanderleidallagnolo/Zabbix_API_through_Angular): an Angular app that calls the Zabbix JSON-RPC API (`host.get`) with a user-supplied endpoint and token, and lists the monitored hosts with their IP and status.
 
-c. I am returning to the I.T. area, so my experience and knowledge are far greater than what
-is seeing here at this moment. I will update and increment gradually.
+## Experience
 
-## 💞️ I’m looking to collaborate on anything
-- 📫 How to reach me 
--  - vanderlei.dallagnolo@gmail.com
--  - vanderlei.dallagnolo@protonmail.con 
--  - vanderlei.dallagnolo@voltaraprogramar.com
+- **Team Lead Manager**, Oakmont Group · 2024–present · remote
+- **Senior .NET Developer**, Evertec · 2023–2024 · remote
+- **Full-stack Developer**, Ellevo · 2022–2024 · remote · Classic ASP, Visual Basic, C#/.NET, SQL Server, Azure DevOps
+- **Full Stack Developer and IT entrepreneur**, Teclógica and other companies · 2000–2014 · founded a company that developed an ERP for the textile industry; also worked in analysis, project design and development
 
-<!---
-vanderleidallagnolo/vanderleidallagnolo is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+## Certifications and education
+
+Micro Focus, 2024:
+
+- ITOM-SMAX Certified Presales Engineer
+- ITOM-Universal Discovery and CMDB Certified Presales Engineer
+- ITOM-HCMX Certified Presales Engineer
+
+Bachelor's degree, Computer Technology, UNIASSELVI (2000–2004)
+
+## Contact
+
+- 📫 [vanderlei.dallagnolo@gmail.com](mailto:vanderlei.dallagnolo@gmail.com)
+- [LinkedIn](https://www.linkedin.com/in/vanderlei-dallagnolo-8b1549244)
