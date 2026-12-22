@@ -47,6 +47,7 @@ I work spec-first: architecture, schema and release plans are documented before 
 ### 📫 Get in touch
 
 - 🌐 [tgw.solutions](https://tgw.solutions)
+- 💼 [LinkedIn](https://www.linkedin.com/in/vanderlei-dallagnolo-8b1549244/)
 - ✉️ [vanderlei.dallagnolo@tgw.solutions](mailto:vanderlei.dallagnolo@tgw.solutions)
 
 Open to projects in enterprise systems, integrations and secure business platforms.
